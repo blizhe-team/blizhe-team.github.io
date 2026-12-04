@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ближе — Новый год для команды</title>
+<meta name="description" content="Новогодняя программа под ключ для распределённых команд: Карта года, «Люди года», викторина «Кто есть кто» и праздничный стиль компании. Ваш организатор проводит всё сам — без агентств и больших бюджетов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE взрослое, уверенное предложение для HR и руководителей: тепло, без крика
+   IDEA распределённая команда как созвездие городов, которое к Новому году сходится ближе
+   PICTURE тёмное созвездие с тёплыми огнями и три карточки главных платформ; ниже — живые экраны в галереях
+   COLOUR графит для тёмных полос, жемчужный белый для светлых, клюквенный — акцент, морозный голубой — опора
+   TYPE Onest 800 для заголовков, Onest 400–600 для текста
+   LAYOUT заголовок во всю ширину, созвездие под ним; платформы — текст и галерея экранов рядом; на телефоне всё в одну колонку */
+:root{color-scheme:light dark;--bg:light-dark(#FAFAF8,#111215);--ink:light-dark(#16171B,#F1F2F4);--muted:light-dark(#5A5F6A,#AEB4BF);--night:#16171B;--night2:#23252B;--accent:#D3324B;--accent-ink:light-dark(#B8263E,#FF7085);--lav:#CFE0F0;--card:light-dark(#FFFFFF,#1B1D22);--line:light-dark(#E3E6EA,#2C2F36);--soft:light-dark(#EEF2F6,#18191E)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Onest,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.06;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,48px)}
+h3{font-size:22px;letter-spacing:-.015em}
+p{margin:0 0 12px}
+img{max-width:100%;height:auto;display:block}
+[hidden]{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(60px,7vw,110px)}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:700px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;font:600 16px Onest,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.acc{background:var(--accent);color:#fff}.btn.acc:hover{background:#B92740}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--night) 94%,transparent);backdrop-filter:blur(10px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:21px;letter-spacing:-.02em}
+.logo svg{width:28px;height:28px}
+.menu{display:flex;gap:24px;margin-left:auto;font-size:15px}
+.menu a{color:#D5D9E0;text-decoration:none}.menu a:hover{color:#fff}
+.top .btn{min-height:42px;padding:8px 20px;font-size:15px}
+@media(max-width:960px){.menu{display:none}.top .btn{margin-left:auto}}
+.hero{background:var(--night);color:#fff;padding-top:clamp(48px,6vw,88px);overflow:hidden}
+.hero h1{font-size:clamp(38px,5.6vw,72px);max-width:1000px}
+.hero h1 em{font-style:normal;color:var(--lav)}
+.hero .lead{color:#C9CDD4;max-width:740px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;max-width:980px}
+.stats div{border-top:1px solid rgba(255,255,255,.22);padding-top:12px;font-size:14.5px;color:#C9CDD4;line-height:1.4}
+.stats b{display:block;font-size:clamp(24px,2.6vw,32px);color:#fff;letter-spacing:-.02em;white-space:nowrap;margin-bottom:2px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sky{position:relative;margin-top:clamp(24px,4vw,48px);height:clamp(420px,40vw,500px)}
+.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.float{position:absolute;width:min(300px,30%);background:#fff;color:var(--night);border-radius:18px;padding:16px 18px 18px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.float .k{font-size:13px;font-weight:700;color:#B8263E;margin-bottom:6px}
+.float b{display:block;font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.float small{display:block;color:#5A5F6A;font-size:13.5px;margin-top:6px;line-height:1.4}
+.f1{left:0;top:14%}.f2{left:35%;top:44%}.f3{right:0;top:6%}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.opts span{font-size:13px;background:#EEF2F6;border-radius:8px;padding:6px 8px}
+.opts span.on{background:var(--accent);color:#fff}
+.bar{height:6px;border-radius:9px;background:#EEF2F6;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;width:74%;background:var(--accent)}
+.sample{position:absolute;right:0;bottom:14px;font-size:13px;color:#8E95A1}
+@media(max-width:760px){.sky{height:auto;padding-bottom:36px}.sky svg{height:220px;position:relative}.float{position:relative;inset:auto;width:auto;margin-top:12px}.sample{position:static;margin-top:10px;display:block}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="7" cy="9" r="3" fill="#CFE0F0"/><circle cx="21" cy="7" r="3" fill="#CFE0F0"/><circle cx="14" cy="20" r="4.5" fill="#D3324B"/><path d="M7 9L14 20L21 7" stroke="#CFE0F0" stroke-width="1.5" fill="none"/></svg>Ближе</a>
+  <nav class="menu"><a href="#platforms">Платформы</a><a href="#mood">Атмосфера</a><a href="#season">План</a><a href="#price">Стоимость</a><a href="#faq">Вопросы</a></nav>
+  <a class="btn acc" href="#contact">Консультация</a>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <h1>Новый год, после которого команда становится <em>ближе</em></h1>
+  <p class="lead">Новогодняя программа под ключ для распределённых команд. Три интерактивные платформы, праздничный стиль вашей компании и сценарий на две недели. Проводит ваш организатор — без агентств, площадок и больших бюджетов.</p>
+  <div class="cta"><a class="btn acc" href="#contact">Записаться на консультацию</a><a class="btn ghost" href="#platforms">Смотреть платформы</a></div>
+  <div class="stats">
+    <div><b>2 недели</b>праздника в рабочем чате</div>
+    <div><b>3 платформы</b>в цветах и с логотипом компании</div>
+    <div><b>15 минут</b>в день — вся работа организатора</div>
+    <div><b>0 ₽</b>на площадку, ведущих и подрядчиков</div>
+  </div>
+  <div class="sky">
+    <svg id="stars" role="img" aria-label="Созвездие городов команды"></svg>
+    <div class="float f1"><div class="k">Карта года</div><b>Мы — это 29 городов</b><small>74 истории о том, как встречают Новый год от Калининграда до Владивостока</small><div class="bar"><i></i></div></div>
+    <div class="float f2"><div class="k">Люди года · Надёжное плечо</div><b>Мария Фёдорова</b><small>«Подхватит, если горит релиз, и сделает это так, что никто не заметит пожара»</small></div>
+    <div class="float f3"><div class="k">Кто есть кто</div><b>Этот человек пробежал марафон в Стамбуле</b><div class="opts"><span>Анна</span><span class="on">Максим</span><span>Илья</span><span>Ольга</span></div></div>
+    <span class="sample">Имена и цифры — пример</span>
+  </div>
+</div></section>
+
+<style>
+.vs{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:900px){.vs{grid-template-columns:minmax(0,1fr)}}
+.rows{border-top:1px solid var(--line)}
+.rows .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rows .h{font-size:14px;font-weight:700;color:var(--muted);padding-block:12px}
+.rows .h span:last-child{color:var(--accent-ink)}
+.rows .r span:first-child{color:var(--muted)}
+.rows .r span:last-child{font-weight:600}
+@media(max-width:560px){.rows .r{grid-template-columns:minmax(0,1fr);gap:4px}.rows .h{display:none}.rows .r span:first-child{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--muted) 50%,transparent)}}
+.author{margin-top:28px;padding:20px 22px;border-radius:18px;background:var(--soft);font-size:16px}
+.author b{display:block;margin-bottom:4px}
+</style>
+<section class="band" id="why"><div class="wrap vs">
+  <div>
+    <h2>Удалённой команде не нужен ещё один квиз про кино</h2>
+    <p class="lead">Нужен повод узнать друг друга, сказать спасибо и почувствовать себя частью целого. Программа «Ближе» построена вокруг ваших людей — их городов, историй и достижений.</p>
+    <div class="author"><b>Проверено на практике</b>Программу разработала руководитель HR распределённой IT-команды из 190 человек — и провела её в своей компании.</div>
+  </div>
+  <div class="rows">
+    <div class="r h"><span>Обычный онлайн-корпоратив</span><span>Программа «Ближе»</span></div>
+    <div class="r"><span>Один вечер, о котором забывают к январю</span><span>Две недели праздника, которого ждут каждый день</span></div>
+    <div class="r"><span>Вопросы про фильмы и столицы</span><span>Истории и достижения ваших сотрудников</span></div>
+    <div class="r"><span>Участвуют те, кто смог подключиться</span><span>Участвует каждый — в любое время, из любого города</span></div>
+    <div class="r"><span>Чужой стиль и ведущий со стороны</span><span>Ваш логотип, ваши цвета, ваши ценности</span></div>
+    <div class="r"><span>Оплата за каждого участника</span><span>Одна цена за всю компанию, а не за каждого участника</span></div>
+  </div>
+</div></section>
+
+<style>
+.plat{background:var(--soft)}
+.tool{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4.5vw,64px);align-items:center;margin-top:clamp(48px,6vw,88px)}
+.tool.rev .txt{order:2}.tool.rev{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+@media(max-width:900px){.tool,.tool.rev{grid-template-columns:minmax(0,1fr)}.tool.rev .txt{order:0}}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--accent-ink);margin-bottom:10px}
+.tool h3{font-size:clamp(28px,3vw,38px);margin-bottom:14px}
+.tool .txt>p{color:var(--muted)}
+.points{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.points li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:16px}
+.points li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:8px}
+.gal .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.gal .tabs button{font:600 14.5px Onest,Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:40px;cursor:pointer}
+.gal .tabs button[aria-selected=true]{background:var(--night);color:#fff;border-color:var(--night)}
+:root[data-theme=dark] .gal .tabs button[aria-selected=true]{background:var(--lav);color:var(--night);border-color:var(--lav)}
+.screen{position:relative;aspect-ratio:16/10.5;border-radius:20px;overflow:hidden;background:linear-gradient(150deg,#23252B,#16171B);box-shadow:0 30px 70px rgba(22,23,27,.18)}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.screen img.phone{left:50%;right:auto;width:auto;height:92%;top:4%;transform:translateX(-50%);border-radius:18px;object-fit:contain;box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+</style>
+<section class="band plat" id="platforms"><div class="wrap">
+  <h2>Три платформы — сердце праздника</h2>
+  <p class="lead">Работают в браузере на телефоне и компьютере, без установки приложений. Оформляются в стиле вашей компании, данные хранятся в вашем Google-аккаунте.</p>
+  <p class="note">На экранах — пример для вымышленной компании «Ромашка».</p>
+
+  <div class="tool">
+    <div class="txt">
+      <span class="tag">Первый день праздника</span>
+      <h3>Карта года</h3>
+      <p>Каждый отмечает свой город, делится новогодней традицией и фото. За несколько дней карта загорается огнями — и команда впервые видит, насколько она большая.</p>
+      <ul class="points"><li>истории и фото из каждого города</li><li>живой счётчик: сколько коллег уже отметились</li><li>режим показа для общего звонка</li></ul>
+    </div>
+    <div class="gal">
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true">Карта</button><button role="tab" aria-selected="false">Анкета города</button></div>
+      <div class="screen"><img src="map.jpg" alt="Карта года: города компании и истории сотрудников"><img class="phone" hidden src="map-form.jpg" alt="Анкета: город, традиция и фото"></div>
+    </div>
+  </div>
+
+  <div class="tool rev">
+    <div class="txt">
+      <span class="tag">Главная история праздника</span>
+      <h3>«Люди года»</h3>
+      <p>Коллеги выдвигают друг друга в номинациях по ценностям компании и пишут, за что благодарны. Финалисты и итоги считаются автоматически — победителей выбирает сама команда.</p>
+      <ul class="points"><li>номинации по ценностям вашей компании</li><li>выдвижение, шорт-лист и голосование без ручного подсчёта</li><li>каждый номинант получает письмо со словами коллег</li></ul>
+    </div>
+    <div class="gal">
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true">Номинации</button><button role="tab" aria-selected="false">Выдвижение</button><button role="tab" aria-selected="false">Голосование</button><button role="tab" aria-selected="false">Награждение</button></div>
+      <div class="screen"><img src="people-nominations.jpg" alt="Четыре номинации по ценностям компании"><img hidden src="people-form.jpg" alt="Форма выдвижения коллеги"><img hidden src="people-vote.jpg" alt="Голосование за финалистов"><img hidden src="people-winner.jpg" alt="Объявление победителя на общем звонке"></div>
+    </div>
+  </div>
+
+  <div class="tool">
+    <div class="txt">
+      <span class="tag">Кульминация финального звонка</span>
+      <h3>Викторина «Кто есть кто»</h3>
+      <p>Сотрудники присылают о себе неожиданные факты и фото. На звонке все угадывают с телефона, о ком речь, — а после ответа герой рассказывает свою историю.</p>
+      <ul class="points"><li>вопросы собираются из анкет автоматически</li><li>пульт ведущего и экран для трансляции</li><li>таблица лидеров и три победителя</li></ul>
+    </div>
+    <div class="gal">
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true">Экран игрока</button><button role="tab" aria-selected="false">Анкета участника</button><button role="tab" aria-selected="false">Пульт ведущего</button></div>
+      <div class="screen"><img class="phone" src="quiz-player.jpg" alt="Вопрос викторины на телефоне игрока"><img class="phone" hidden src="quiz-form.jpg" alt="Анкета: факты о себе и фото"><img hidden src="quiz-host.jpg" alt="Пульт ведущего викторины"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.mood-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:40px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.m .pic{background:var(--soft);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.m .pic img{width:100%}
+.m .t{padding:20px 22px 24px}
+.m h3{font-size:20px;margin-bottom:8px}
+.m p{color:var(--muted);font-size:15.5px;margin:0}
+.m1{grid-column:span 7}.m2{grid-column:span 5}.m3{grid-column:span 6}.m4{grid-column:span 6}
+.m2 .pic{flex:1;background:#EEF4EC}.m2 .pic img{object-fit:contain}
+.m3 .pic,.m4 .pic{aspect-ratio:16/9}.m3 .pic img{height:100%;object-fit:cover}.m4 .pic{background:#EEF4EC}.m4 .pic img{object-fit:contain;padding:0 12px}
+@media(max-width:900px){.m1,.m2,.m3,.m4{grid-column:1/-1}}
+.posts{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px;align-items:center;background:var(--night);color:#fff;border-radius:22px;padding:clamp(22px,3vw,34px)}
+.posts p{color:#C9CDD4;margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--night2);border-radius:999px;padding:8px 14px;font-size:14.5px}
+@media(max-width:900px){.posts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="mood"><div class="wrap">
+  <h2>Праздничный стиль компании — с первого дня</h2>
+  <p class="lead">Новогоднее настроение появляется везде, где общается команда: в чатах, на звонках и даже на аватарках сотрудников.</p>
+  <div class="mood-grid">
+    <div class="m m1"><div class="pic"><img src="avatar-builder.jpg" alt="Конструктор новогодних аватарок"></div><div class="t"><h3>Конструктор аватарок</h3><p>Сотрудник загружает фото, выбирает шаблон, шапку или гирлянду — и через минуту получает праздничную аватарку. Фото не покидает его устройство.</p></div></div>
+    <div class="m m2"><div class="pic"><img src="logo-ny.jpg" alt="Новогодняя версия логотипа компании"></div><div class="t"><h3>Новогодний логотип</h3><p>Праздничная версия вашего логотипа для чатов, рассылок и презентаций.</p></div></div>
+    <div class="m m3"><div class="pic"><img src="call-bg.jpg" alt="Фон для видеозвонков в стиле компании"></div><div class="t"><h3>Фоны для видеозвонков</h3><p>Единый праздничный фон для финального звонка и декабрьских встреч.</p></div></div>
+    <div class="m m4"><div class="pic"><img src="chat-covers.jpg" alt="Новогодние обложки рабочих чатов"></div><div class="t"><h3>Обложки рабочих чатов</h3><p>Новогодние аватарки групп и каналов — в едином фирменном стиле.</p></div></div>
+    <div class="posts"><div><h3>Посты на каждый день</h3><p>Готовые тексты для общего чата: что опубликовать, когда и с какой просьбой.</p></div><div class="chips"><span>Наша ёлка</span><span>Рабочее место в огнях</span><span>Новогодний плейлист</span><span>Питомцы и дети</span><span>Праздничный стол</span><span>Стена благодарности</span></div></div>
+  </div>
+  <p class="note">Изображения — пример для вымышленной компании «Ромашка».</p>
+</div></section>
+
+<style>
+.season{background:var(--night);color:#fff}
+.season .lead{color:#C9CDD4}
+.weeks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;position:relative}
+.weeks::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,var(--lav),var(--accent))}
+.weeks>div{position:relative;padding:34px 24px 0 0}
+.weeks>div::before{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--night);border:3px solid var(--lav)}
+.weeks>div:last-child::before{border-color:var(--accent);background:var(--accent)}
+.weeks h3{font-size:22px;margin-bottom:12px}
+.weeks ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;color:#C9CDD4;font-size:15.5px}
+.weeks li b{color:#fff;font-weight:600}
+@media(max-width:900px){.weeks{grid-template-columns:minmax(0,1fr);gap:28px;padding-left:28px}.weeks::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--lav),var(--accent))}.weeks>div{padding:0}.weeks>div::before{left:-28px}}
+.call{margin-top:48px}
+.call h3{font-size:20px;margin-bottom:14px}
+.cg5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.cg5 div{background:var(--night2);border-radius:14px;padding:14px 16px}
+.cg5 b{display:block;font-size:20px;color:var(--lav);white-space:nowrap}
+.cg5 span{font-size:14.5px;color:#E3E6EB;line-height:1.35;display:block;margin-top:4px}
+@media(max-width:900px){.cg5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band season" id="season"><div class="wrap">
+  <h2>Две недели до Нового года</h2>
+  <p class="lead">Десять рабочих дней в общем чате и звонок в финале. Каждый день — одно короткое задание, в выходные команда отдыхает. Календарь подстраиваем под вас.</p>
+  <div class="weeks">
+    <div><h3>Первая неделя</h3><ul><li><b>Карта года</b> — начало праздника</li><li><b>«Люди года»:</b> выдвижение коллег</li><li>аватарки, ёлки и плейлист в чате</li></ul></div>
+    <div><h3>Вторая неделя</h3><ul><li><b>Голосование</b> за финалистов</li><li><b>Анкеты</b> для викторины</li><li>питомцы, рабочие места, праздничный стол</li></ul></div>
+    <div><h3>Финальный звонок</h3><ul><li><b>1–1,5 часа</b> всей компанией</li><li>итоги года и награждение</li><li>викторина «Кто есть кто»</li></ul></div>
+  </div>
+  <div class="call"><h3>Программа финального звонка</h3>
+    <div class="cg5">
+      <div><b>10 мин</b><span>Слово руководителя</span></div>
+      <div><b>5 мин</b><span>Карта года: кто мы и где мы</span></div>
+      <div><b>20 мин</b><span>Награждение «Людей года»</span></div>
+      <div><b>30–45 мин</b><span>Викторина «Кто есть кто»</span></div>
+      <div><b>5 мин</b><span>Победители и общее фото</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.gain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:40px}
+@media(max-width:900px){.gain{grid-template-columns:minmax(0,1fr)}}
+.gain div{border-top:2px solid var(--ink);padding-top:18px}
+.gain h3{margin-bottom:12px}
+.gain ul{margin:0;padding-left:18px;color:var(--muted);display:grid;gap:6px;font-size:16px}
+</style>
+<section class="band" id="result"><div class="wrap">
+  <h2>Что вы получаете</h2>
+  <div class="gain">
+    <div><h3>Руководство</h3><ul><li>команду, которая знает и ценит друг друга</li><li>признание по ценностям компании</li><li>праздник без расходов на площадку и подрядчиков</li></ul></div>
+    <div><h3>HR-служба</h3><ul><li>готовый сценарий, тексты и платформы</li><li>15 минут в день вместо недель подготовки</li><li>цифры участия: сколько отметились, выдвинули, проголосовали</li></ul></div>
+    <div><h3>Сотрудники</h3><ul><li>тёплые слова от коллег</li><li>повод рассказать о себе и узнать других</li><li>праздник из любого города, в удобное время</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.price{background:var(--soft)}
+.pgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:40px}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.5vw,40px)}
+.offer .row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.offer .sum{font-size:clamp(42px,5vw,60px);font-weight:800;letter-spacing:-.03em;white-space:nowrap;margin:18px 0 4px}
+.offer .per{color:var(--muted);font-size:15px}
+.inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;list-style:none;padding:0;margin:24px 0 28px}
+@media(max-width:600px){.inc{grid-template-columns:minmax(0,1fr)}}
+.inc li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;font-size:15.5px}
+.inc li::before{content:"✓";color:var(--accent-ink);font-weight:800}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:22px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-weight:700}
+.steps b{display:block;font-size:17px}.steps span{color:var(--muted);font-size:15.5px}
+</style>
+<section class="band price" id="price"><div class="wrap">
+  <h2>Стоимость</h2>
+  <div class="pgrid">
+    <div class="offer">
+      <div class="row"><h3>Новогодняя программа под ключ</h3><span class="per">для команд от 10 до 300 человек</span></div>
+      <p class="sum">от 50 000 ₽</p>
+      <p class="per">Одна цена за всю компанию. Точную стоимость назовём после консультации — она зависит от состава программы.</p>
+      <ul class="inc">
+        <li>Карта года, «Люди года» и викторина</li>
+        <li>номинации по ценностям компании</li>
+        <li>конструктор новогодних аватарок</li>
+        <li>новогодний логотип и фоны для звонков</li>
+        <li>обложки рабочих чатов</li>
+        <li>календарь праздника и посты на каждый день</li>
+        <li>сценарий финального звонка</li>
+        <li>сопровождение до финала</li>
+      </ul>
+      <a class="btn acc" href="#contact">Записаться на консультацию</a>
+    </div>
+    <ol class="steps">
+      <li><div><b>Консультация, 30 минут</b><span>Знакомимся с командой, ценностями и календарём. Бесплатно.</span></div></li>
+      <li><div><b>Подготовка, 3–5 рабочих дней</b><span>Настраиваем платформы в вашем стиле, готовим тексты и материалы.</span></div></li>
+      <li><div><b>Запуск вместе с организатором</b><span>Устанавливаем и проверяем всё за час.</span></div></li>
+      <li><div><b>Праздник</b><span>Ваш организатор ведёт праздник, мы на связи до финального звонка.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<style>
+.qa{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:900px){.qa{grid-template-columns:minmax(0,1fr)}}
+.qa details{border-bottom:1px solid var(--line);padding:18px 0}
+.qa summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-size:24px;line-height:1;color:var(--accent-ink);flex:none}
+.qa details[open] summary::after{content:"–"}
+.qa p{color:var(--muted);margin:10px 0 0}
+</style>
+<section class="band" id="faq"><div class="wrap qa">
+  <h2>Вопросы</h2>
+  <div>
+    <details><summary>Кто проводит программу?</summary><p>HR или любой сотрудник, которому доверяет команда. Каждый день — около 15 минут на публикацию поста, в финале — звонок на 1–1,5 часа по готовому сценарию.</p></details>
+    <details><summary>Нужны ли технические знания?</summary><p>Нет. Платформы работают на Google Таблицах вашей компании, установку мы проводим вместе с организатором.</p></details>
+    <details><summary>Где хранятся данные сотрудников?</summary><p>В Google-аккаунте вашей компании — у нас к ним доступа нет. Фото для аватарок не покидают устройство сотрудника.</p></details>
+    <details><summary>Какие мессенджеры подходят?</summary><p>Любые рабочие: VK Teams, Telegram, Slack, «Пачка» и другие. Сотрудники открывают платформы по ссылкам из постов.</p></details>
+    <details><summary>Можно выбрать только часть программы?</summary><p>Да. Например, только «Людей года» и викторину. Состав и стоимость обсудим на консультации.</p></details>
+    <details><summary>Когда начинать подготовку?</summary><p>За 3–4 недели до последнего рабочего дня года. Если времени меньше — напишите, подберём сокращённый вариант.</p></details>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--night);color:#fff}
+.contact .lead{color:#C9CDD4}
+.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px;background:var(--night2);border-radius:22px;padding:clamp(20px,3vw,30px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+label{font-weight:600;font-size:14.5px;color:#E3E6EB;display:block;margin-bottom:6px}
+input,textarea{width:100%;font:16px Onest,Arial,sans-serif;padding:13px 15px;border-radius:12px;border:1px solid #3A3D45;background:#fff;color:var(--night)}
+textarea{min-height:90px;resize:vertical}
+.out{background:#fff;color:var(--night);border-radius:14px;padding:14px 16px;font-size:15px;white-space:pre-wrap}
+.fine{font-size:13.5px;color:#9AA1AD;margin:0}
+.sendrow{display:flex;flex-wrap:wrap;gap:10px}
+.tg{display:inline-flex;align-items:center;gap:14px;margin-top:28px;color:#fff;text-decoration:none;background:#23252B;border-radius:16px;padding:14px 20px 14px 16px}
+.tg svg{width:34px;height:34px;color:#CFE0F0;flex:none}
+.tg span{font-size:14.5px;color:#C9CDD4;line-height:1.3}.tg b{display:block;font-size:19px;color:#fff}
+.tg:hover{background:#2C2F36}
+footer a{color:#D5D9E0}
+footer{background:#0F1013;color:#9AA1AD;font-size:14px;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="band contact" id="contact"><div class="wrap cgrid">
+  <div>
+    <h2>Обсудим ваш Новый год</h2>
+    <p class="lead">Бесплатная консультация на 30 минут: покажем платформы вживую и расскажем, как праздник пройдёт именно у вас.</p>
+    <a class="tg" href="https://t.me/JuliyaDei"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg><span>Написать в Telegram<b>@JuliyaDei</b></span></a>
+  </div>
+  <form id="f" novalidate>
+    <div class="two">
+      <div><label for="fname">Имя</label><input id="fname" autocomplete="name" placeholder="Анна"></div>
+      <div><label for="fcomp">Компания</label><input id="fcomp" autocomplete="organization" placeholder="«Ромашка»"></div>
+    </div>
+    <div class="two">
+      <div><label for="fsize">Размер команды</label><input id="fsize" inputmode="numeric" placeholder="120 человек"></div>
+      <div><label for="fcont">Telegram или почта</label><input id="fcont" placeholder="@anna или anna@company.ru"></div>
+    </div>
+    <div><label for="fnote">Что важно для вас</label><textarea id="fnote" placeholder="Например: команда в 15 городах, хотим отметить лучших"></textarea></div>
+    <button class="btn acc" type="submit">Записаться на консультацию</button>
+    <div class="out" id="out" hidden></div>
+    <div class="sendrow" id="send" hidden><button class="btn ghost" type="button" id="copy">Скопировать заявку</button><a class="btn acc" href="https://t.me/JuliyaDei">Отправить в Telegram</a></div>
+    <p class="fine">Скопируйте заявку и отправьте её в Telegram @JuliyaDei. Нажимая кнопку, вы соглашаетесь на обработку контактных данных для связи с вами.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>Ближе — новогодняя программа для распределённых команд</span><a href="https://t.me/JuliyaDei">Telegram: @JuliyaDei</a></div></footer>
+
+<script>
+{
+  const svg=document.getElementById('stars');
+  let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const pts=[];for(let i=0;i<46;i++)pts.push([rnd(),rnd(),rnd()]);
+  const draw=()=>{
+    const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+    const P=pts.map(p=>[16+p[0]*(W-32),18+p[1]*(H-36),p[2]]);
+    let lines='';
+    P.forEach((a,i)=>{P.map((b,j)=>[j,Math.hypot(a[0]-b[0],a[1]-b[1])]).filter(x=>x[0]!==i).sort((x,y)=>x[1]-y[1]).slice(0,2)
+      .forEach(([j,d])=>{if(j>i&&d<W*.22)lines+=`<line x1="${a[0]}" y1="${a[1]}" x2="${P[j][0]}" y2="${P[j][1]}"/>`});});
+    const dots=P.map((p,i)=>{const hot=i%7===0,r=hot?5:1.6+p[2]*2.2;
+      return (hot?`<circle cx="${p[0]}" cy="${p[1]}" r="18" fill="url(#g)"/>`:'')+`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${hot?'#D3324B':'#CFE0F0'}" opacity="${hot?1:.45+p[2]*.5}"/>`}).join('');
+    svg.innerHTML=`<defs><radialGradient id="g"><stop offset="0" stop-color="#D3324B" stop-opacity=".55"/><stop offset="1" stop-color="#D3324B" stop-opacity="0"/></radialGradient></defs><g stroke="#CFE0F0" stroke-opacity=".22" stroke-width="1">${lines}</g>${dots}`;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(svg);
+
+  document.querySelectorAll('.gal').forEach(g=>{
+    const tabs=[...g.querySelectorAll('[role=tab]')],imgs=[...g.querySelectorAll('.screen img')];
+    const show=i=>{tabs.forEach((t,k)=>t.setAttribute('aria-selected',k===i));imgs.forEach((im,k)=>im.hidden=k!==i);};
+    tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(i));t.addEventListener('keydown',e=>{
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;show(n);tabs[n].focus();}});});
+  });
+
+  const f=document.getElementById('f'),out=document.getElementById('out'),copy=document.getElementById('copy'),send=document.getElementById('send');
+  let msg='';
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    msg='Здравствуйте! Хочу записаться на консультацию по новогодней программе «Ближе».'+(v('fname')?'\nИмя: '+v('fname'):'')+(v('fcomp')?'\nКомпания: '+v('fcomp'):'')+(v('fsize')?'\nРазмер команды: '+v('fsize'):'')+(v('fcont')?'\nКонтакт: '+v('fcont'):'')+(v('fnote')?'\nВажно: '+v('fnote'):'');
+    out.textContent=msg;out.hidden=false;send.hidden=false;copy.textContent='Скопировать заявку';
+  });
+  copy.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(msg);copy.textContent='Скопировано — вставьте в Telegram'}catch(err){copy.textContent='Выделите текст выше и скопируйте'}
+  });
+}
+</script>
+</body>
+</html>
